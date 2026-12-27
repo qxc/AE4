@@ -5,419 +5,235 @@
 \input{tikzcardsTwoTTS.tex}
 \begin{document}
 \begin{center}\begin{tikzpicture} 
-\cardbackground{Relic} 
-\cardimage{R14} 
-\cardtitle{Storm Unveiler} 
+\cardbackground{Minion} 
+\cardimage{general} 
+\cardtitle{Dread Shrieker} 
 \cardborder{} 
-\cardcontent{At the start of any ally's turn you may discard this. If you do, draw a card and that ally conjures. \newline Gain 1 charge.} 
+\cardcontent{\Immediately: \small {This has no maximum life. The player with the most expensive card in hand places that card on top of a different player's deck. This gains life equal to its cost.} \newline \Persistent: Unleash.} 
 \cardprice{2} 
-\sync{0.27}
+\cardhp{4} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Power} 
+\cardimage{general} 
+\cardtitle{Unbound Decay} 
+\cardborder{} 
+\cardcontent{\To \Discard: Lose 4 charges. \newline \Power 2: Unleash. Any player suffers 2 damage. Instead of discarding this, place 2 power tokens on this.} 
+\cardprice{2} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Power} 
+\cardimage{general} 
+\cardtitle{Shatter Resolve} 
+\cardborder{} 
+\cardcontent{\To \Discard: Discard a card in hand that costs 5 \Money or more. \newline \Power 4: Unleash. Gravehold suffers 2 damage. Two different players each place a card in hand on top of their deck.} 
+\cardprice{1} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Attack} 
+\cardimage{general} 
+\cardtitle{Brutal Stab} 
+\cardborder{} 
+\cardcontent{Unleash. \newline Any player suffers 2 damage and discards a card in hand.} 
+\cardprice{1} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Power} 
+\cardimage{upgraded-basic} 
+\cardtitle{Nerve Thread} 
+\cardborder{} 
+\cardcontent{\Power 2: Unleash. \newline Place this in front of the player with the most opened breaches. \newline \small {At the start of that player's turn, they suffer 1 damage. When that player gains a card from the most expensive supply pile, discard this.}} 
+\cardprice{1} 
+\sync{  }
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Power} 
+\cardimage{n2} 
+\cardtitle{Overload Circuits } 
+\cardborder{} 
+\cardcontent{\Power 3: Place 2 nemesis tokens on Cursed Sentinel. \newline \Or \newline Remove 4 \Money tokens from Aether Titan.} 
+\cardprice{2} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \begin{tikzpicture} 
 \cardbackground{Gem} 
-\cardimage{G11} 
-\cardtitle{Resonating Gravium} 
+\cardimage{N4} 
+\cardtitle{Blighted Crown} 
 \cardborder{} 
-\cardcontent{When you gain this, any prepped spell gains \Echo until end of turn. \newline Gain 2 \Money. \newline \Or \newline Cast any player's prepped spell.} 
+\cardcontent{When you gain this, you may discard a card in hand. If you do, place this on top of your deck. \newline Gain 2 \Money. \newline When you gain the most expensive card in the supply this turn, destroy this and Gravehold gains life equal to its cost.} 
 \cardprice{3} 
-\sync{0.27}
+\carddevcost{2} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \begin{tikzpicture} 
 \cardbackground{Gem} 
-\cardimage{G12} 
-\cardtitle{Bluestone} 
+\cardimage{N4} 
+\cardtitle{Blighted Stabilizer} 
 \cardborder{} 
-\cardcontent{Gain 2 \Money. \newline You may destroy a card in hand that costs 2 \Money or more. If you do, swap this for Deathstone. } 
+\cardcontent{When you gain this, you may discard a card in hand. If you do, place this on top of your deck. \newline Gain 2 \Money. \newline When you gain a gem this turn, destroy this and Gravehold gains 4 life.} 
 \cardprice{3} 
-\sync{0.27}
+\carddevcost{2} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \begin{tikzpicture} 
 \cardbackground{Gem} 
-\cardimage{G3} 
-\cardtitle{Prehistoric Opal} 
+\cardimage{N4} 
+\cardtitle{Blighted Engine} 
 \cardborder{} 
-\cardcontent{When you gain this, you may discard a card in hand. If you do, destroy a gem or relic you played this turn. \newline Gain 2 \Money.} 
+\cardcontent{When you gain this, you may discard a card in hand. If you do, place this on top of your deck. \newline Gain 2 \Money. \newline When you gain a charge this turn, destroy this and Gravehold gains 3 life.} 
 \cardprice{3} 
-\sync{0.27}
+\carddevcost{2} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \begin{tikzpicture} 
 \cardbackground{Gem} 
-\cardimage{G5} 
-\cardtitle{Reverberating Pearl} 
+\cardimage{N4} 
+\cardtitle{Blighted Core} 
 \cardborder{} 
-\cardcontent{Gain 2 \Money. \newline Any ally may discard a Reverberating Pearl in hand. If they do, that player gains 3 \Money tokens.} 
+\cardcontent{When you gain this, you may discard a card in hand. If you do, place this on top of your deck. \newline Gain 2 \Money. \newline When you use your ability this turn, destroy this and Gravehold gains 6 life.} 
 \cardprice{3} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Relic} 
-\cardimage{G2} 
-\cardtitle{Blasting Wand} 
-\cardborder{} 
-\cardcontent{You may cast a prepped spell that you prepped this turn. If that spell costs 3 \Money or less, you may destroy it. Otherwise, it deals 1 additional damage.} 
-\cardprice{3} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Relic} 
-\cardimage{R2} 
-\cardtitle{Chargeddy} 
-\cardborder{} 
-\cardcontent{Gain 1 charge. When you use your ability this turn, swap this for Chargenado.} 
-\cardprice{3} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Relic} 
-\cardimage{R4} 
-\cardtitle{Focination} 
-\cardborder{} 
-\cardcontent{Focus your closed breach with the lowest focus cost. If you have no closed breaches, swap this for Eternal Drill} 
-\cardprice{3} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Relic} 
-\cardimage{R5} 
-\cardtitle{Whiplash Conduit} 
-\cardborder{} 
-\cardcontent{\Attach this to any ally's breach. When a spell is cast from this breach, the player who cast that spell gains 1 \Money token. You may destroy that spell. Then, place this into any ally's hand.} 
-\cardprice{3} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Relic} 
-\cardimage{R9} 
-\cardtitle{Galactic Knife} 
-\cardborder{} 
-\cardcontent{Any ally gains 2 \Money tokens. \newline \Or \newline Any player destroys a card in their discard pile. If that card costs 3 \Money or more, Gravehold gains 3 life.} 
-\cardprice{3} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Spell} 
-\cardimage{S1} 
-\cardtitle{Rearranging Blast} 
-\cardborder{} 
-\cardcontent{While prepped, once per turn during your main phase you may discard a card in hand to silence a minion. \newline \Cast: Deal 2 damage.} 
-\cardprice{3} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Spell} 
-\cardimage{S5} 
-\cardtitle{Aqua Fall} 
-\cardborder{} 
-\cardcontent{While prepped, when you suffer damage you may destroy this to prevent that damage. \newline \Cast: Deal 2 damage} 
-\cardprice{3} 
-\sync{0.27}
+\carddevcost{2} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \begin{tikzpicture} 
 \cardbackground{Gem} 
-\cardimage{G4} 
-\cardtitle{Granite Guard} 
+\cardimage{N4} 
+\cardtitle{Blighted Orb} 
 \cardborder{} 
-\cardcontent{When discarded, gain 2 \Money tokens. \newline Gain 2 \Money.} 
-\cardprice{4} 
-\sync{0.27}
+\cardcontent{When you gain this, you may discard a card in hand. If you do, place this on top of your deck. \newline Gain 2 \Money. \newline When you focus or open a breach this turn, or if you have no closed breaches, destroy this and Gravehold gains 4 life.} 
+\cardprice{3} 
+\carddevcost{2} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \begin{tikzpicture} 
 \cardbackground{Gem} 
-\cardimage{G6} 
-\cardtitle{Threaded Beryl} 
+\cardimage{N4} 
+\cardtitle{Blighted Lantern} 
 \cardborder{} 
-\cardcontent{When developed, any ally gains 1 charge. \newline Gain 2 \Money. Gain an additional 1 \Money if any ally has 2 or more charges.} 
-\cardprice{4} 
-\carddevcost{3} 
-\sync{0.27}
+\cardcontent{When you gain this, you may discard a card in hand. If you do, place this on top of your deck. \newline Gain 2 \Money. \newline When you gain a card that costs 4 \Money or less this turn, destroy this and Gravehold gains 4 life.} 
+\cardprice{3} 
+\carddevcost{2} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \begin{tikzpicture} 
 \cardbackground{Gem} 
-\cardimage{G8} 
-\cardtitle{Thorned Astral} 
+\cardimage{N4} 
+\cardtitle{Blighted Lantern} 
 \cardborder{} 
-\cardcontent{When you gain this, place it on top of your deck. \newline Gain 2 \Money. \newline \Recall: Conjure.} 
-\cardprice{4} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Relic} 
-\cardimage{R7} 
-\cardtitle{Swapakazam} 
-\cardborder{} 
-\cardcontent{Place a card with a different name than this that you played this turn into any ally's hand. That ally gains 1 charge.} 
-\cardprice{4} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Relic} 
-\cardimage{R8} 
-\cardtitle{Bound Rush} 
-\cardborder{} 
-\cardcontent{\small{Any player gains a spell from the supply that costs 6 \Money or less. \newline \Or \newline Choose any card name. Spells with that name gain \Link until end of turn. Any player gains 1 \Money token and may prep a spell in hand.}} 
-\cardprice{4} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Spell} 
-\cardimage{S11} 
-\cardtitle{Swappitus} 
-\cardborder{} 
-\cardcontent{\Cast: Deal 3 damage. Place a card in hand into any ally's hand.} 
-\cardprice{4} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Spell} 
-\cardimage{S17} 
-\cardtitle{ Team Trample} 
-\cardborder{} 
-\cardcontent{\Cast: Deal 2 damage. Any ally may reveal a copy of this card in hand to give this \Echo. If there's a copy of this card in any ally's discard pile, that ally gains 1 charge.} 
-\cardprice{4} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Spell} 
-\cardimage{S2} 
-\cardtitle{Spirit Rush} 
-\cardborder{} 
-\cardcontent{\Link. \newline \Cast: Deal 3 damage. If there's a spell prepped to the breach this spell was cast from, you may place any spell in your discard pile into any ally's hand.} 
-\cardprice{4} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Spell} 
-\cardimage{S3} 
-\cardtitle{Flame Guard} 
-\cardborder{} 
-\cardcontent{When discarded, silence a minion. \newline \Cast: Deal 3 damage.} 
-\cardprice{4} 
-\sync{0.27}
+\cardcontent{When you gain this, you may discard a card in hand. If you do, place this on top of your deck. \newline Gain 2 \Money. \newline When you gain a card that costs 4 \Money or less this turn, destroy this and Gravehold gains 4 life.} 
+\cardprice{3} 
+\carddevcost{2} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \begin{tikzpicture} 
 \cardbackground{Gem} 
-\cardimage{G7} 
-\cardtitle{Dilutium} 
+\cardimage{N4} 
+\cardtitle{Blighted Gauntlet} 
 \cardborder{} 
-\cardcontent{Gain 3 \Money. \newline Each ally that has a gem that costs 2 \Money or more in their hand gains 1 \Money token.} 
-\cardprice{5} 
-\sync{0.27}
+\cardcontent{When you gain this, you may discard a card in hand. If you do, place this on top of your deck. \newline Gain 2 \Money. \newline When you gain a relic this turn, destroy this and Gravehold gains 4 life.} 
+\cardprice{3} 
+\carddevcost{2} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \begin{tikzpicture} 
-\cardbackground{Gem} 
-\cardimage{G9} 
-\cardtitle{Duplicatium} 
+\cardbackground{Attack} 
+\cardimage{n4} 
+\cardtitle{Maddening Lash} 
 \cardborder{} 
-\cardcontent{When you gain this on your turn, any ally may lose 2 charges. If they do, that ally gains a copy and places it on top of their deck. \newline Gain 3 \Money.} 
-\cardprice{5} 
-\sync{0.27}
+\cardcontent{Unleash twice. Any player draws two cards. \newline \Or \newline Any player suffers 4 damage. A different player discards two cards in hand. Any player gains a magicraft card.} 
+\cardprice{1} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \begin{tikzpicture} 
-\cardbackground{Relic} 
-\cardimage{R1} 
-\cardtitle{Pale Ember} 
+\cardbackground{Power} 
+\cardimage{n4} 
+\cardtitle{Verdant Pestilence} 
 \cardborder{} 
-\cardcontent{During any ally's turn, you may discard this. If you do, that ally gains 2 \Money tokens and places the next card they gain on top of their deck. Silence a minion. \newline Gain 1 charge and 1 \Money.} 
-\cardprice{5} 
-\sync{0.27}
+\cardcontent{\To \Discard: Discard a magicraft card in hand and lose 1 charge. \newline \Power 3: The player with the most prepped spells suffers 3 damage and discards two prepped spells.} 
+\cardprice{1} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \begin{tikzpicture} 
-\cardbackground{Relic} 
-\cardimage{R6} 
-\cardtitle{Galvanized Globe} 
+\cardbackground{Minion} 
+\cardimage{n4} 
+\cardtitle{Quartzine Parasite} 
 \cardborder{} 
-\cardcontent{Focus any ally's breach twice. \newline \Or \newline Cast any player's prepped spell. The players may collectively lose 2 charges. If they do, cast a spell in any player's discard pile.} 
-\cardprice{5} 
-\sync{0.27}
+\cardcontent{\small {\Defeated: Gain a magicraft card.} \newline \Persistent: The player with the most opened breaches suffers 1 damage and discards a card in hand.} 
+\cardprice{1} 
+\cardhp{7} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \begin{tikzpicture} 
-\cardbackground{Spell} 
-\cardimage{S12} 
-\cardtitle{From Nothing} 
+\cardbackground{Power} 
+\cardimage{n4} 
+\cardtitle{Calcified Grasp} 
 \cardborder{} 
-\cardcontent{\Cast: Deal 3 damage. Focus any player's closed breach with the lowest focus cost. Then, any player with no closed breaches conjures.} 
-\cardprice{5} 
-\sync{0.27}
+\cardcontent{\To \Discard: Spend 7 \Money. \newline \Power 3: Unleash twice. Set this next to the magicraft supply pile. For the rest of the game, when a player gains a magicraft card, that player suffers 1 damage.} 
+\cardprice{2} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \begin{tikzpicture} 
-\cardbackground{Spell} 
-\cardimage{S13} 
-\cardtitle{Electro Snap} 
+\cardbackground{Minion} 
+\cardimage{n4} 
+\cardtitle{Tunneling Byrex} 
 \cardborder{} 
-\cardcontent{If there are 2 or fewer copies of this in its supply pile, this has \Echo. \newline \Cast: Deal 2 damage. Gain 1 \Money.} 
-\cardprice{5} 
-\carddevcost{4} 
-\sync{0.27}
+\cardcontent{\Persistent: The player with the most charges suffers 2 damage. \newline \Or \newline Any player discards a magicraft card in their hand.} 
+\cardprice{2} 
+\cardhp{9} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \begin{tikzpicture} 
-\cardbackground{Spell} 
-\cardimage{S7} 
-\cardtitle{Volatile Blaze} 
+\cardbackground{Power} 
+\cardimage{n4} 
+\cardtitle{Petrifying Plague} 
 \cardborder{} 
-\cardcontent{At the end of your casting phase if this is prepped, destroy it. If you do, gain 1 life, 2 charges and focus any player's breach. \newline \Cast: Deal 3 damage.} 
-\cardprice{5} 
-\sync{0.27}
+\cardcontent{\To \Discard: Discard 2 prepped spells that cost 3 \Money or more. \newline \Power 3: Unleash. The players collectively discard two cards in hand that cost 3 \Money or more. Any player suffers 4 damage.} 
+\cardprice{2} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \begin{tikzpicture} 
-\cardbackground{Gem} 
-\cardimage{G1} 
-\cardtitle{Combustite} 
+\cardbackground{Minion} 
+\cardimage{n4} 
+\cardtitle{Blighteater} 
 \cardborder{} 
-\cardcontent{{When this is destroyed, deal damage equal to 6 minus the number of copies of this in its supply pile. (Ignore this effect while this card is in the supply.)} \newline Gain 3 \Money. Destroy a gem you played this turn.} 
-\cardprice{6} 
-\carddevcost{4} 
-\sync{0.27}
+\cardcontent{\small {\Persistent: The player with the most expensive card in hand suffers 3 damage. \newline \Or \newline Any player destroys a magicraft card in their hand or discard pile.}} 
+\cardprice{3} 
+\cardhp{14} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \begin{tikzpicture} 
-\cardbackground{Relic} 
-\cardimage{R10} 
-\cardtitle{Tethered Conduit} 
+\cardbackground{Attack} 
+\cardimage{n4} 
+\cardtitle{Mutate} 
 \cardborder{} 
-\cardcontent{\Attach this to any player's breach. \newline When a spell is cast from this breach, that spell deals 2 additional damage and place that spell into any ally's hand.} 
-\cardprice{6} 
-\carddevcost{4} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Relic} 
-\cardimage{R11} 
-\cardtitle{Chargenado} 
-\cardborder{} 
-\cardcontent{This starts in the swap zone. \newline Gain 2 charges. \newline You may destroy this, if you do, Gravehold gains 3 life.} 
-\cardprice{6} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Spell} 
-\cardimage{S10} 
-\cardtitle{Chrono Theft} 
-\cardborder{} 
-\cardcontent{When you develop this, reveal the turn order deck. You may return it in any order. \newline \Cast: Deal 4 damage. Any ally may discard a card in hand. If they do, gain 1 life.} 
-\cardprice{6} 
-\carddevcost{5} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Spell} 
-\cardimage{S15} 
-\cardtitle{Reaching Slice} 
-\cardborder{} 
-\cardcontent{While prepped, at the end of your casting phase, gain a card from any supply pile that has 3 or fewer cards in it. \newline \Cast: Deal 4 damage.} 
-\cardprice{6} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Spell} 
-\cardimage{S8} 
-\cardtitle{Force of Assault} 
-\cardborder{} 
-\cardcontent{When you prep this, reveal the top three cards of your deck, return them in any order, then Conjure. \newline \Cast: Deal 4 damage.} 
-\cardprice{6} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Gem} 
-\cardimage{G10} 
-\cardtitle{Deathstone} 
-\cardborder{} 
-\cardcontent{This starts in the swap zone. There are only 3 copies of this. \newline Gain 2 \Money. Deal 2 damage.} 
-\cardprice{7} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Relic} 
-\cardimage{R13} 
-\cardtitle{Exodia} 
-\cardborder{} 
-\cardcontent{When you develop this, any ally gains 2 \Money tokens. \newline Cast any player's prepped that spell. That spell deals 2 additional damage plus 2 additional damage for each Exodia in any player's hand or discard pile.} 
-\cardprice{7} 
-\carddevcost{5} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Spell} 
-\cardimage{S14} 
-\cardtitle{Eternal Drill} 
-\cardborder{} 
-\cardcontent{This starts in the swap zone. \newline \Cast: Deal 3 damage. Deal 2 additional damage for each player that has no closed breaches.} 
-\cardprice{7} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Spell} 
-\cardimage{S18} 
-\cardtitle{Memory Whip} 
-\cardborder{} 
-\cardcontent{\Cast: Deal 2 damage. \Recall: Deal 2 damage.} 
-\cardprice{7} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Spell} 
-\cardimage{S9} 
-\cardtitle{Futurlase} 
-\cardborder{} 
-\cardcontent{\Cast: Deal 5 damage. Reveal the top two cards of the nemesis deck. You may discard one or return them in any order.} 
-\cardprice{7} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Spell} 
-\cardimage{S19} 
-\cardtitle{Ignis Blastus} 
-\cardborder{} 
-\cardcontent{While prepped, once per turn during any player's main phase, that player may prep a spell to your opened breach. \newline \Cast: Deal 3 damage. Deal 2 additional damage for each other prepped spell. Then, destroy any number of prepped spells.} 
-\cardprice{8} 
-\sync{0.27}
-\end{tikzpicture}
-\hspace{-4mm}
-\begin{tikzpicture} 
-\cardbackground{Spell} 
-\cardimage{S20} 
-\cardtitle{Parabreach} 
-\cardborder{} 
-\cardcontent{While prepped, once per turn during your main phase, focus any player's breach. \newline \Cast: Deal 6 damage. You may destroy one of your opened breaches. If you do, deal 4 additional damage and place this into any player's hand.} 
-\cardprice{8} 
-\sync{0.27}
+\cardcontent{Unleash twice. \newline Any player discards three cards in hand, gains three magicraft cards and places those cards on top of their deck.} 
+\cardprice{3} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \end{center}

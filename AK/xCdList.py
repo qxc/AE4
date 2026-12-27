@@ -47,84 +47,78 @@ def defaultProcess(text):
     newText3 = newText2.replace("@__", "\\newline ")
     return newText3
 
-def processCards(baseFile = "ZXcList", fileName = "cdList.csv"):
+def processCards(baseFile="ZXcList", fileName="cdList.csv"):
     texFile = baseFile + ".tex"
     pdfFile = baseFile + ".pdf"
     numCards = 0
-    f = open(texFile, "w")
-    f.write(makeHeader())
+
     if not os.path.exists(fileName):
         return
-    with open(fileName) as csvfile:
-        reader = csv.DictReader(csvfile)
-        for row in reader:
-            if row['Card Status'] == "":
-                continue
-            name = row['Name Of Card']
-            try:
-                cost = row['Cost']
-            except:
-                cost = ""
-            try:
-                cardType = row['Type'].capitalize()
-            except:
-                cardType = ""
-            image = row['Image']
-            originalText = row['Description']
-            text = defaultProcess(originalText)
-            try:
-                supplyDeck = row['Supply Deck']
-            except: supplyDeck = ""
-            try:
-                afterburn1 = row['Afterburn Text']
-                afterburn = defaultProcess(afterburn1)
-            except:
-                afterburn = ""
-            try:
-                hp = row['HP']
-            except:
-                hp = ""
-            try:
-                shield = row['Shield']
-            except:
-                shield = ""
-            try:
-                sync = row ['Sync']
-            except:
-                sync = ""
-            try:
-                number = row['Supply']
-            except:
-                number = 1
-            try:
-                levelNum = row['LevelNum']
-            except:
-                levelNum = ""
-            try:
-                minionBonus = row['Minion Bonus']
-            except:
-                minionBonus = ""
-            try:
-                playerCount = row['Player Count']
-            except:
-                playerCount = ""
-            try:
-                levelHeader = row['Level Header']
-            except:
-                levelHeader = ""
-            if number == "":
-                continue
-            card = createCard(name, cardType, cost, text, image, hp, shield, sync, afterburn, supplyDeck, levelNum, minionBonus, playerCount, levelHeader)
-            f.write(card*int(number))
-            numCards += int(number)
-    if numCards % 3 == 2:
-        card = createCard("Blank", "", "", "","", "", "", "", "", "", "", "", "", "")
-        f.write(card)
-    f.write("\end{center}\n\end{document}")
-    f.close()
+
+    with open(texFile, "w", encoding="utf-8") as f:
+        f.write(makeHeader())
+
+        with open(fileName, newline="", encoding="utf-8") as csvfile:
+            reader = csv.DictReader(csvfile)
+            if not reader.fieldnames:
+                f.write("\\end{center}\n\\end{document}")
+                return
+
+            # Normalize CSV column names once (e.g., "Type " -> "type")
+            reader.fieldnames = [
+                field.strip().lower() if field is not None else ""
+                for field in reader.fieldnames
+            ]
+
+            def get_col(row, column_name, default=""):
+                key = column_name.strip().lower()
+                value = row.get(key)
+                return "" if value is None else value.strip()
+
+            for row in reader:
+                if get_col(row, "Card Status") == "":
+                    continue
+
+                name = get_col(row, "Name Of Card")
+                cost = get_col(row, "Cost")
+                cardType = get_col(row, "Type").capitalize()
+                image = get_col(row, "Image")
+                originalText = get_col(row, "Description")
+                text = defaultProcess(originalText)
+                supplyDeck = get_col(row, "Supply Deck")
+
+                afterburn1 = get_col(row, "Afterburn Text")
+                afterburn = defaultProcess(afterburn1) if afterburn1 else ""
+
+                hp = get_col(row, "HP")
+                shield = get_col(row, "Shield")
+                sync = get_col(row, "Sync")
+
+                supply_raw = get_col(row, "Supply")
+                if supply_raw == "":
+                    continue
+                number = int(supply_raw)
+
+                levelNum = get_col(row, "LevelNum")
+                minionBonus = get_col(row, "Minion Bonus")
+                playerCount = get_col(row, "Player Count")
+                levelHeader = get_col(row, "Level Header")
+
+                card = createCard(
+                    name, cardType, cost, text, image, hp, shield, sync,
+                    afterburn, supplyDeck, levelNum, minionBonus, playerCount, levelHeader
+                )
+                f.write(card * number)
+                numCards += number
+
+        if numCards % 3 == 2:
+            card = createCard("Blank", "", "", "", "", "", "", "", "", "", "", "", "", "")
+            f.write(card)
+
+        f.write("\\end{center}\n\\end{document}")
+
     compileFile(texFile)
-    subprocess.Popen([pdfFile],shell=True)
-    return
+    subprocess.Popen([pdfFile], shell=True)
 
 def makeHeader():
     header = "\\documentclass{article}\n\\nonstopmode\n\input{libs.tex}"
