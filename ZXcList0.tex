@@ -2,16 +2,238 @@
 \nonstopmode
 \input{libs.tex}
 \input{colors.tex}
-\input{tikzcardsTwo.tex}
+\input{tikzcardsTwoTTS.tex}
 \begin{document}
 \begin{center}\begin{tikzpicture} 
-\cardbackground{Relic} 
-\cardimage{m4} 
-\cardtitle{Boundless Mind} 
+\cardbackground{Minion} 
+\cardimage{general} 
+\cardtitle{Dread Shrieker} 
 \cardborder{} 
-\cardcontent{Any ally gains 1 charge. \newline Reveal the top card of the turn order deck. You may place that card on the bottom of the turn order deck.} 
+\cardcontent{\Immediately: \small {This has no maximum life. The player with the most expensive card in hand places that card on top of a different player's deck. This gains life equal to its cost.} \newline \Persistent: Unleash.} 
 \cardprice{2} 
-\sync{0.48}
+\cardhp{4} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Power} 
+\cardimage{general} 
+\cardtitle{Unbound Decay} 
+\cardborder{} 
+\cardcontent{\To \Discard: Lose 4 charges. \newline \Power 2: Unleash. Any player suffers 2 damage. Instead of discarding this, place 2 power tokens on this.} 
+\cardprice{2} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Power} 
+\cardimage{general} 
+\cardtitle{Shatter Resolve} 
+\cardborder{} 
+\cardcontent{\To \Discard: Discard a card in hand that costs 5 \Money or more. \newline \Power 4: Unleash. Gravehold suffers 2 damage. Two different players each place a card in hand on top of their deck.} 
+\cardprice{1} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Attack} 
+\cardimage{general} 
+\cardtitle{Brutal Stab} 
+\cardborder{} 
+\cardcontent{Unleash. \newline Any player suffers 2 damage and discards a card in hand.} 
+\cardprice{1} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Power} 
+\cardimage{upgraded-basic} 
+\cardtitle{Nerve Thread} 
+\cardborder{} 
+\cardcontent{\Power 2: Unleash. \newline Place this in front of the player with the most opened breaches. \newline \small {At the start of that player's turn, they suffer 1 damage. When that player gains a card from the most expensive supply pile, discard this.}} 
+\cardprice{1} 
+\sync{  }
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Power} 
+\cardimage{n2} 
+\cardtitle{Overload Circuits } 
+\cardborder{} 
+\cardcontent{\Power 3: Place 2 nemesis tokens on Cursed Sentinel. \newline \Or \newline Remove 4 \Money tokens from Aether Titan.} 
+\cardprice{2} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Gem} 
+\cardimage{N4} 
+\cardtitle{Blighted Crown} 
+\cardborder{} 
+\cardcontent{When you gain this, you may discard a card in hand. If you do, place this on top of your deck. \newline Gain 2 \Money. \newline When you gain the most expensive card in the supply this turn, destroy this and Gravehold gains life equal to its cost.} 
+\cardprice{3} 
+\carddevcost{2} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Gem} 
+\cardimage{N4} 
+\cardtitle{Blighted Stabilizer} 
+\cardborder{} 
+\cardcontent{When you gain this, you may discard a card in hand. If you do, place this on top of your deck. \newline Gain 2 \Money. \newline When you gain a gem this turn, destroy this and Gravehold gains 4 life.} 
+\cardprice{3} 
+\carddevcost{2} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Gem} 
+\cardimage{N4} 
+\cardtitle{Blighted Engine} 
+\cardborder{} 
+\cardcontent{When you gain this, you may discard a card in hand. If you do, place this on top of your deck. \newline Gain 2 \Money. \newline When you gain a charge this turn, destroy this and Gravehold gains 3 life.} 
+\cardprice{3} 
+\carddevcost{2} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Gem} 
+\cardimage{N4} 
+\cardtitle{Blighted Core} 
+\cardborder{} 
+\cardcontent{When you gain this, you may discard a card in hand. If you do, place this on top of your deck. \newline Gain 2 \Money. \newline When you use your ability this turn, destroy this and Gravehold gains 6 life.} 
+\cardprice{3} 
+\carddevcost{2} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Gem} 
+\cardimage{N4} 
+\cardtitle{Blighted Orb} 
+\cardborder{} 
+\cardcontent{When you gain this, you may discard a card in hand. If you do, place this on top of your deck. \newline Gain 2 \Money. \newline When you focus or open a breach this turn, or if you have no closed breaches, destroy this and Gravehold gains 4 life.} 
+\cardprice{3} 
+\carddevcost{2} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Gem} 
+\cardimage{N4} 
+\cardtitle{Blighted Lantern} 
+\cardborder{} 
+\cardcontent{When you gain this, you may discard a card in hand. If you do, place this on top of your deck. \newline Gain 2 \Money. \newline When you gain a card that costs 4 \Money or less this turn, destroy this and Gravehold gains 4 life.} 
+\cardprice{3} 
+\carddevcost{2} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Gem} 
+\cardimage{N4} 
+\cardtitle{Blighted Lantern} 
+\cardborder{} 
+\cardcontent{When you gain this, you may discard a card in hand. If you do, place this on top of your deck. \newline Gain 2 \Money. \newline When you gain a card that costs 4 \Money or less this turn, destroy this and Gravehold gains 4 life.} 
+\cardprice{3} 
+\carddevcost{2} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Gem} 
+\cardimage{N4} 
+\cardtitle{Blighted Gauntlet} 
+\cardborder{} 
+\cardcontent{When you gain this, you may discard a card in hand. If you do, place this on top of your deck. \newline Gain 2 \Money. \newline When you gain a relic this turn, destroy this and Gravehold gains 4 life.} 
+\cardprice{3} 
+\carddevcost{2} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Attack} 
+\cardimage{n4} 
+\cardtitle{Maddening Lash} 
+\cardborder{} 
+\cardcontent{Unleash twice. Any player draws two cards. \newline \Or \newline Any player suffers 4 damage. A different player discards two cards in hand. Any player gains a magicraft card.} 
+\cardprice{1} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Power} 
+\cardimage{n4} 
+\cardtitle{Verdant Pestilence} 
+\cardborder{} 
+\cardcontent{\To \Discard: Discard a magicraft card in hand and lose 1 charge. \newline \Power 3: The player with the most prepped spells suffers 3 damage and discards two prepped spells.} 
+\cardprice{1} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Minion} 
+\cardimage{n4} 
+\cardtitle{Quartzine Parasite} 
+\cardborder{} 
+\cardcontent{\small {\Defeated: Gain a magicraft card.} \newline \Persistent: The player with the most opened breaches suffers 1 damage and discards a card in hand.} 
+\cardprice{1} 
+\cardhp{7} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Power} 
+\cardimage{n4} 
+\cardtitle{Calcified Grasp} 
+\cardborder{} 
+\cardcontent{\To \Discard: Spend 7 \Money. \newline \Power 3: Unleash twice. Set this next to the magicraft supply pile. For the rest of the game, when a player gains a magicraft card, that player suffers 1 damage.} 
+\cardprice{2} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Minion} 
+\cardimage{n4} 
+\cardtitle{Tunneling Byrex} 
+\cardborder{} 
+\cardcontent{\Persistent: The player with the most charges suffers 2 damage. \newline \Or \newline Any player discards a magicraft card in their hand.} 
+\cardprice{2} 
+\cardhp{9} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Power} 
+\cardimage{n4} 
+\cardtitle{Petrifying Plague} 
+\cardborder{} 
+\cardcontent{\To \Discard: Discard 2 prepped spells that cost 3 \Money or more. \newline \Power 3: Unleash. The players collectively discard two cards in hand that cost 3 \Money or more. Any player suffers 4 damage.} 
+\cardprice{2} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Minion} 
+\cardimage{n4} 
+\cardtitle{Blighteater} 
+\cardborder{} 
+\cardcontent{\small {\Persistent: The player with the most expensive card in hand suffers 3 damage. \newline \Or \newline Any player destroys a magicraft card in their hand or discard pile.}} 
+\cardprice{3} 
+\cardhp{14} 
+\sync{0.52}
+\end{tikzpicture}
+\hspace{-4mm}
+\begin{tikzpicture} 
+\cardbackground{Attack} 
+\cardimage{n4} 
+\cardtitle{Mutate} 
+\cardborder{} 
+\cardcontent{Unleash twice. \newline Any player discards three cards in hand, gains three magicraft cards and places those cards on top of their deck.} 
+\cardprice{3} 
+\sync{0.52}
 \end{tikzpicture}
 \hspace{-4mm}
 \end{center}
